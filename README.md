@@ -2,6 +2,8 @@
 
 A final-year Computer Science portfolio project exploring how a support assistant can answer questions from official OPNsense guides and show where each step came from.
 
+**Live demo** · [Open SupportLens on Streamlit](https://supportlens.streamlit.app/)
+
 > [!WARNING]
 > **Educational demonstration only.** SupportLens is unsuitable for production support. Verify every recommendation against the [official OPNsense documentation](https://docs.opnsense.org/) before changing a system. A genuine citation can still accompany the wrong advice.
 
