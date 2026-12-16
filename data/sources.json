@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Quickstart / getting started",
+    "url": "https://docs.opnsense.org/hardware/quickstart.html",
+    "copyright": "© Copyright 2016-2026, Deciso B.V.",
+    "sha256": "73298fcb7774fa3307407ac265771adc16f56e7400fef5f72e214fee60da427e"
+  },
+  {
+    "title": "Initial Installation & Configuration",
+    "url": "https://docs.opnsense.org/manual/install.html",
+    "copyright": "© Copyright 2016-2026, Deciso B.V.",
+    "sha256": "fb0be8599042b3ca62368b7a0ca2b8b3db13dec6908886ca4529e33a01f268cd"
+  },
+  {
+    "title": "Serial Console connectivity",
+    "url": "https://docs.opnsense.org/hardware/serial_connectivity.html",
+    "copyright": "© Copyright 2016-2026, Deciso B.V.",
+    "sha256": "aa50ec0ae549264df62ad963ba150fdc623e011323afd8cfd104a39f094f9b14"
+  },
+  {
+    "title": "Gateways",
+    "url": "https://docs.opnsense.org/manual/gateways.html",
+    "copyright": "© Copyright 2016-2026, Deciso B.V.",
+    "sha256": "ed57ce7b9b46a5e3baddd01fd9557ffc93ab616f5c5d58e5db6c10b8a688cfd6"
+  },
+  {
+    "title": "Support",
+    "url": "https://docs.opnsense.org/hardware/support.html",
+    "copyright": "© Copyright 2016-2026, Deciso B.V.",
+    "sha256": "0942e855c12d128862248bdecb0139d8bd0f005827d1f8b0c33e6a375ebfd630"
+  }
+]

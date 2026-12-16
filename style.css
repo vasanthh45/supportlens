@@ -1,0 +1,56 @@
+header[data-testid="stHeader"] {display:none}
+.stMainBlockContainer {max-width:900px;padding:0 28px 28px}
+.stMainBlockContainer, .stMainBlockContainer textarea, .stMainBlockContainer button,
+.stMainBlockContainer h1, .stMainBlockContainer h3, [data-testid="stText"] {
+  font-family:"Segoe UI",Arial,sans-serif!important;
+}
+.mast {
+  background:#0c1c3b;color:white;display:flex;align-items:center;gap:12px;
+  box-shadow:0 0 0 100vmax #0c1c3b;clip-path:inset(0 -100vmax);
+  height:72px;
+}
+.mast strong {font-size:23px;letter-spacing:-.8px}
+.lens {width:34px;height:34px;background:#325fff;border-radius:9px;position:relative;flex:none}
+.lens::before,.lens::after {content:"";position:absolute;background:white}
+.lens::before {width:14px;height:14px;background:none;border:2px solid white;border-radius:50%;left:6px;top:6px}
+.lens::after {width:10px;height:3px;transform:rotate(45deg);left:19px;top:23px;border-radius:3px}
+.mast span {margin-left:auto;color:#d1def6;font-size:14px}
+.intro {padding:16px 0 5px}
+.scope {color:#204edb;font-weight:650;font-size:14px}
+.scope span {margin-left:12px;border-left:1px solid #bac7dc;padding-left:12px;color:#50627b;font-weight:500}
+.intro h1 {font-size:34px;letter-spacing:-1.2px;padding:10px 0 6px!important;margin:0!important;line-height:1.2}
+.intro p {color:#445675;margin:0}
+.st-key-questionbox,.st-key-answer {
+  background:white;padding:22px 24px;border:1px solid #dae2ef;
+  border-radius:14px;box-shadow:0 3px 8px #132e6006;
+}
+.st-key-examples button {background:#eef3ff;border:1px solid #dbe5ff;color:#1b46bb;min-height:34px;border-radius:7px}
+.st-key-examples button:hover {background:#dee9ff;border-color:#204edb}
+.st-key-examples button p {font-size:14px;font-weight:550}
+.st-key-questionbox label p {font-size:16px;font-weight:650}
+.st-key-questionbox textarea {font-size:16px!important;padding:14px!important}
+.st-key-questionbox [data-baseweb="textarea"] {border:1px solid #aabbd3;border-radius:9px}
+.st-key-questionbox [data-baseweb="textarea"]:focus-within {outline:2px solid #204edb}
+.st-key-questionbox [type="submit"],.st-key-questionbox [data-testid="stBaseButton-primaryFormSubmit"] {min-height:44px}
+[data-testid="stCaptionContainer"],[data-testid="stCaptionContainer"] p,
+[data-testid="stCaptionContainer"] * {color:#465773!important;opacity:1!important;font-size:14px}
+.st-key-answer h3 {padding:0 0 8px;font-size:22px}
+.st-key-answer [data-testid="stText"] {font-size:16px;line-height:1.55}
+.st-key-answer a {font-size:14px;color:#1948c4}
+.st-key-answer [class*="st-key-step"] {gap:4px;border-left:3px solid #c8d8ff;padding-left:14px}
+[data-testid="stExpander"] details {background:white;border:1px solid #dae2ef;border-radius:10px}
+[data-testid="stExpander"] summary p {font-weight:550}
+@media(max-width:640px){
+  .stMainBlockContainer {padding:0 15px 20px}
+  .mast {height:62px;gap:9px}
+  .mast span {font-size:11px;max-width:130px;line-height:1.35}
+  .mast strong {font-size:19px}
+  .lens {transform:scale(.88)}
+  .intro {padding:6px 0 0}
+  .intro h1 {font-size:26px;letter-spacing:-.8px}
+  .intro p {font-size:15px}
+  .st-key-questionbox,.st-key-answer {padding:15px}
+  .st-key-examples {gap:8px;display:grid!important;grid-template-columns:1fr 1fr}
+  .st-key-examples > div,.st-key-examples button {width:100%!important}
+  .st-key-examples button p {font-size:13px}
+}

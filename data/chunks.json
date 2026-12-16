@@ -1,0 +1,352 @@
+[
+  {
+    "chunk_id": "451ba564cdbe2b70",
+    "document_title": "Quickstart / getting started",
+    "section_heading": "Intro",
+    "text": "After opening the box of your just delivered appliance, there should be a quickstart included. Your OPNsense® appliance has been pre-installed with the OPNsense® Business Edition software\nThis quickstart applies to all of the devices acquired from the OPNsense® Shop (https://shop.opnsense.com/), which includes the following series:\nSeries | Formfactor | Range | Network driver(s)\nDEC6XX | Desktop | Entry level | igc\nDEC7XX | Desktop | Midrange | igc, ax\nDEC8XX | Desktop | Enterprise | igc, ax\nDEC26XX | Rack | Entry level | igc\nDEC27XX | Rack | Midrange | igc, ax\nDEC38XX | Rack | Enterprise | igc, ax\nDEC40XX | Rack | Enterprise / Datacenter | igc, ax, [ice]",
+    "source_url": "https://docs.opnsense.org/hardware/quickstart.html#intro"
+  },
+  {
+    "chunk_id": "c95de6356bdcb37f",
+    "document_title": "Quickstart / getting started",
+    "section_heading": "Port assignments",
+    "text": "The Ethernet ports of the appliance are assigned as follows:\nPort 0 is assigned to LAN with IP address 192.168.1.1 and has a DHCP Server running with IP range from 192.168.1.100 to 192.168.1.199.\nPort 1 is assigned to WAN and uses DHCP Client to obtain an IP-address.\nAdditional ports available on the device are left unconfigured, you can assign them later using Interfaces->Assignments.\nNote: Ports on the devices are all numbered, 0-X (e.g. 0,1,2) for all 1 gbps standard ethernet ports, X0-XX for SFP+ ports (e.g. X0, X1), XXV0-XXVX for SFP28 ports (e.g. XXV0, XXV1). The numbering corresponds with the driver numbering, e.g. port 0 is usually igc0, see the product range for drivers used in the different models",
+    "source_url": "https://docs.opnsense.org/hardware/quickstart.html#port-assignments"
+  },
+  {
+    "chunk_id": "6325161d2adf2e47",
+    "document_title": "Quickstart / getting started",
+    "section_heading": "Console connectivity",
+    "text": "The supplied USB-cable can be used to gain console access (settings are: 115200 8N1). Console access is restricted with a login. Use the following credentials:\n- user : root\n- password : opnsense",
+    "source_url": "https://docs.opnsense.org/hardware/quickstart.html#console-connectivity"
+  },
+  {
+    "chunk_id": "b3c393070a178425",
+    "document_title": "Quickstart / getting started",
+    "section_heading": "Web interface",
+    "text": "To gain access to the web interface (default IP: 192.168.1.1) use the following credentials:\n- user : root\n- password : opnsense",
+    "source_url": "https://docs.opnsense.org/hardware/quickstart.html#web-interface"
+  },
+  {
+    "chunk_id": "435088b80e9f4475",
+    "document_title": "Quickstart / getting started",
+    "section_heading": "Next steps",
+    "text": "After performing basic setup, apply your OPNsense Business Edition license token and then update your system or change to community when not planning to use the supplied license. (The firmware update module is located at System>Firmware>Settings)\nOption 1: use Business Edition license\nOption 2: use Community Edition\nNote: The OPNsense Business Edition license token is sent by email including instructions on how to apply.\nTip: Always update your device after gaining access to the internet, updates are usually available once the device reaches your destination. Just go to the status tab in the firmware section, press “check for updates” and install the pending updates.",
+    "source_url": "https://docs.opnsense.org/hardware/quickstart.html#next-steps"
+  },
+  {
+    "chunk_id": "b3e9ae1c52dea64b",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Initial Installation & Configuration",
+    "text": "Note: Just looking for how to invoke the installer? When the live environment has been started, log in with user installer and password opnsense.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#initial-installation-configuration"
+  },
+  {
+    "chunk_id": "28d22ce1c42a7829",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Architecture",
+    "text": "The software setup and installation of OPNsense® is available for the x86-64 microprocessor architecture only.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#architecture"
+  },
+  {
+    "chunk_id": "938d9d7f137fa774",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Embedded vs Full",
+    "text": "OPNsense offers two Image types with all major releases: embedded and full images. The Embedded Image is intended for environments where preinstalling the storage media is required due to a lack of local resources on the firewall like storage, and/or console access (VGA/Serial). The image is tailored to reduce write cycles as well, but the image can be used anywhere. Another reason for the Embedded Image is to eliminate the need for local console access for installing OPNsense. Installation is managed by prewriting the image to a storage device, installing the storage device, and booting the system.\nFull Images provide installation tools like OPNsense Importer, Live Environment, and Installer. Full Images are released to support different console/hardware installation requirements.\nBoth image types can be installed and run from virtual disks (VM), SD memory cards, USB disks, solid-state disks (SSD), or hard disk drives (HDD).\nThe main differences between embedded and full images are:\nEmbedded | Full\nWrites to RAM disk | Writes to local disk\nNo log data retention after reboot | Log data retention after reboot\nNot intended for local disk writes | Suitable for disk writes.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#embedded-vs-full"
+  },
+  {
+    "chunk_id": "21871bb5a58b5b36",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Embedded vs Full",
+    "text": "Not intended for local disk writes | Suitable for disk writes.\nEmbedded only use, SWAP file is optional | Can enable RAM disk for embedded mode.\nThe embedded image stores logging and cache data in memory only, while full versions will keep the data stored on the local drive. A full version can mimic the behavior of an embedded version by enabling RAM disks, which is especially useful for SD memory card installations.\nWarning: See the chapter Hardware Sizing & Setup for further information on hardware requirements prior to an install.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#embedded-vs-full"
+  },
+  {
+    "chunk_id": "30598a75908d0290",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Installation Images",
+    "text": "Depending on your hardware and use case, different installation options are available:\nType | Description | Image Type\ndvd | ISO image boots into a live environment in VGA-only mode with UEFI support | Full\nvga | USB image boots into a live environment in VGA-only mode with UEFI support | Full\nserial | USB image boots into live environment running in serial console (115200) mode only with UEFI support | Full\nnano | Image for preinstalling onto >=4 GB USB drives, SD, or CF cards for use with embedded devices running in serial console (115200) mode with secondary VGA support (no kernel messages though) | Embedded\nNote: All Full Image types can run both OPNsense Importer before booting into the Live environment and also run Installer once booted into the Live environment.\nWarning: Flash memory cards will only tolerate a limited number of writes and re-writes. For the Nano image, /var/log and /tmp are memory disks by default to prolong the lifetimes of CF/SD cards and SSDs in special cases.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#installation-images"
+  },
+  {
+    "chunk_id": "c40680ef5e4327f5",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Installation Images",
+    "text": "Warning: To enable non-embedded versions: Go to System ‣ Settings ‣ Miscellaneous ‣ Disk / Memory Settings, change the setting, then reboot. Consider enabling an external syslog server as well.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#installation-images"
+  },
+  {
+    "chunk_id": "fe1b573566b813c6",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Image Filename Composition",
+    "text": "Note: Please be aware that the latest installation media does not always correspond with the latest released version available. OPNsense installation images are provided on a scheduled basis with major release versions in January and July. More information on our release schedule is available from our package repository, see README. We are encouraged to update OPNsense after installation to be on the latest release available, see Update Page.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#image-filename-composition"
+  },
+  {
+    "chunk_id": "5a29b7499a606169",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Download and Verification",
+    "text": "The OPNsense distribution can be downloaded from one of our mirrors.\nOpenSSL is used for image file verification. 4 files are needed for verification process:\n- The SHA-256 checksum file (<filename>.sha256)\n- The bzip-compressed image file (<filename>.<image>.bz2)\n- The signature file for the uncompressed image file (<filename>.<image>.sig)\n- The OpenSSL public key (<filename>.pub)\nUse one of the OPNsense mirrors to download these files:\n1. Go to the bottom of OPNsense download page.\n2. Click one of the available mirrors closest to your location.\n3. Download one of each file mentioned above for your Image type.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#download-and-verification"
+  },
+  {
+    "chunk_id": "3bd120b5811267f0",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Download and Verification",
+    "text": "3. Download one of each file mentioned above for your Image type.\nThe OpenSSL public key (.pub) is required to verify against. Although the file is available on the mirror’s repository, you should not trust the copy there. Download it, open it up, and verify the public key matches the one from other sources. If it does not, the mirror may have been hacked, or you may be the victim of a man-in-the-middle attack. Some other sources to get the public key from include:\n- https://pkg.opnsense.org/releases/mirror/README\n- https://forum.opnsense.org/index.php?board=11.0\n- https://opnsense.org/blog/\n- https://github.com/opnsense/changelog/tree/master/community\n- https://pkg.opnsense.org (/<FreeBSD:<version>:<architecture>/<release version>/sets/changelog.txz)",
+    "source_url": "https://docs.opnsense.org/manual/install.html#download-and-verification"
+  },
+  {
+    "chunk_id": "206218561d9eae27",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Download and Verification",
+    "text": "- https://pkg.opnsense.org (/<FreeBSD:<version>:<architecture>/<release version>/sets/changelog.txz)\nNote: Only major release announcements for images contain the public key, and update release announcements will not. i.e. 22.1 will have a copy of the public key in the release announcement, but 22.1.9 will not.\nOnce you download all the required files and verify that the public key matches the public key found in one of the alternate sources listed above, you can be relatively confident that the key has not been tampered with. To verify the downloaded image, run the following commands (substituting the filenames in brackets for the files you downloaded):\nopenssl sha256 OPNsense-<filename>.bz2\nMatch the checksum command output with the checksum values in the file OPNsense-<version>-OpenSSL-checksums-amd64.sha256. If the checksums don’t match, redownload your image file.\nIf the checksums match, continue with the verification commands.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#download-and-verification"
+  },
+  {
+    "chunk_id": "173321aca4c117ab",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Download and Verification",
+    "text": "If the checksums match, continue with the verification commands.\nopenssl base64 -d -in OPNsense-<filename>.<image>.sig -out /tmp/image.sig\nopenssl dgst -sha256 -verify OPNsense-<filename>.pub -signature /tmp/image.sig OPNsense-<filename>.<image>\nWarning: Make sure to unpack the image using bunzip2 before verifying. Our signatures are generated before compressing them (as of OPNsense version 24.1)\nIf the output of the second command is “Verified OK”, your image file was verified successfully, and it is safe to install from it. Any other outputs, and you may need to check your commands for errors, or the image file may have been compromised.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#download-and-verification"
+  },
+  {
+    "chunk_id": "0a766ad72497257a",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Installation Media",
+    "text": "Now that you have downloaded and verified the installation image from above, you must unpack the image file before you can write the image to disk. For Unix-like OSes use the following command:\nbzip2 -d OPNsense-<filename>.bz2\nFor Windows use an application like 7zip. The .bz2 will be removed from the end of the filename after command/application completes.\nAfter unpacking the image you can create the installation media. The easiest method to install OPNsense is to use the USB “vga” Image. If your target platform has a serial console interface choose the “serial” image. If you need to know more about using the serial console interface, consult the serial access how-to.\nWrite the image to a USB flash drive (>=1 GB) or hard disk, using either dd for Unix-like OSes or, for Windows, physdiskwrite, Etcher, or Rufus.\nFreeBSD\ndd if=OPNsense-##.#.##-[Type]-[Architecture].img of=/dev/daX bs=16k",
+    "source_url": "https://docs.opnsense.org/manual/install.html#installation-media"
+  },
+  {
+    "chunk_id": "be0f327bcd05c9e4",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Installation Media",
+    "text": "dd if=OPNsense-##.#.##-[Type]-[Architecture].img of=/dev/daX bs=16k\nWhere X = the device number of your USB flash drive (check dmesg)\nOpenBSD\ndd if=OPNsense-##.#.##-[Type]-[Architecture].img of=/dev/rsd6c bs=16k\nThe device must be the ENTIRE device (in Windows/DOS language: the ‘C’ partition), and a raw I/O device (the ‘r’ in front of the device “sd6”), not a block mode device.\nLinux\nsudo dd if=OPNsense-##.#.##-[Type]-[Architecture].img of=/dev/sdX bs=16k\nwhere X = the IDE device name of your USB flash drive (check with hdparm -i /dev/sdX) (ignore the warning about trailing garbage - it’s because of the digital signature)\nmacOS",
+    "source_url": "https://docs.opnsense.org/manual/install.html#installation-media"
+  },
+  {
+    "chunk_id": "4c882cf64aa0a050",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Installation Media",
+    "text": "macOS\nsudo dd if=OPNsense-##.#.##-[Type]-[Architecture].img of=/dev/rdiskX bs=64k\nwhere r = raw device, and where X = the disk device number of your CF card (check Disk Utility) (ignore the warning about trailing garbage - it’s because of the digital signature)\nWindows\nphysdiskwrite -u OPNsense-##.#.##-[Type]-[Architecture].img\n(use v0.3 or later!)",
+    "source_url": "https://docs.opnsense.org/manual/install.html#installation-media"
+  },
+  {
+    "chunk_id": "5ed0e31374ae8c46",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "System Boot Preparation",
+    "text": "After preparing the installation media, we need to make sure we can access the console (either via keyboard and [virtual]monitor or serial connectivity). Next we need to know how to access the boot menu or the system BIOS (UEFI) to boot from the installation media. In most cases, it will be a function (F#), Del, or ESC key that needs to pressed immediately after powering on (or rebooting) the system. Usually within the first 2 to 3 seconds from powering up.\nTip: OPNsense devices from the OPNsense shop use <ESC> to enter the BIOS and boot selection options.\nNote: Serial connectivity settings for DECXXXX devices can be found here",
+    "source_url": "https://docs.opnsense.org/manual/install.html#system-boot-preparation"
+  },
+  {
+    "chunk_id": "a991cc4b60aaa07f",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Installation Instructions",
+    "text": "Install Instructions\nOPNsense installation boot process allows us to run several optional configuration steps. The boot process was designed to always boot into the live environment, allowing us to access the GUI or even SSH directly. If a timeout was missed, restart the boot procedure.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#installation-instructions"
+  },
+  {
+    "chunk_id": "ccef4159cf938cd0",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "OPNsense Importer",
+    "text": "All Full Images have the OPNsense Importer feature that offers flexibility in recovering failed firewalls, testing new releases without overwriting the current installation by running the new version in memory with the existing configuration or migrating configurations to new hardware installations. Using Importer is slightly different between previous installs with existing configurations on disk vs new installations/migrations.\nFor systems that have OPNsense installed and the configuration intact, here is the process:\n1. Boot the system with installation media\n2. Press any key when you see “Press any key to start the configuration importer”.\n1. If you see the login prompt, you have passed the importer and will need to reboot.\n3. Type the device name of the existing drive that contains the configuration and press enter.\n4. If Importer is successful, the boot process will continue into the live environment using the stored configuration on disk.\n5. If Importer was unsuccessful, we will be returned to the device selection prompt. Confirm the device name is correct and try again. Otherwise, there may be possible disk corruption and restoring from backup.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#opnsense-importer"
+  },
+  {
+    "chunk_id": "f8fdf475f97e068a",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "OPNsense Importer",
+    "text": "At this point, the system will boot up with a fully functional firewall in live environment using existing configuration but will not overwrite the previous installation. Use this feature for safely previewing or testing upgrades.\nFor new installations or migrations, follow this process:\n1. We must have a 2nd USB drive formatted with FAT or FAT32 File system.\n1. Preferable non-bootable USB drive.\n2. Create a conf directory on the root of the USB drive\n3. Place an unencrypted <downloaded backup>.xml into /conf and rename the file to config.xml (/conf/config.xml)\n4. Put both the Installation media and the 2nd USB drive into the system and power up / reboot.\n5. Boot the system from the OPNsense Installation media via Boot Menu or BIOS (UEFI).\n6. Press any key when you see: “Press any key to start the configuration importer”\n7. Type the device name of the 2nd USB Drive, e.g. da0 or nvd0 , and press Enter.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#opnsense-importer"
+  },
+  {
+    "chunk_id": "23d840ac7713065d",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "OPNsense Importer",
+    "text": "7. Type the device name of the 2nd USB Drive, e.g. da0 or nvd0 , and press Enter.\n1. If Importer is successful, the boot process will continue into the Live environment using the configuration stored on the USB drive.\n2. If unsuccessful, the importer will error and return to the device selection prompt. In this case, repeat steps 1-3 again.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#opnsense-importer"
+  },
+  {
+    "chunk_id": "ca0ea81065ecb751",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Live Environment",
+    "text": "After booting with an OPNsense Full Image (DVD, VGA, Serial), the firewall will be in the Live environment with and without the use of OPNsense Importer. We can interact with the Live environment via Local Console, GUI (HTTPS), or SSH.\nBy default, we can log into the shell using the user root with the password opnsense to operate the live environment via the local console.\nThe GUI is accessible at https://192.168.1.1/ using Username: root Password: opnsense by default (unless a previous configuration was imported).\nUsing SSH we can access the firewall at IP 192.168.1.1 . Both the root and installer users are available with the password specified above.\nNote: The installation media is read-only, which means your current live configuration will be lost after reboot.\nContinue to OPNsense Installer to install OPNsense to the local storage device.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#live-environment"
+  },
+  {
+    "chunk_id": "83c3b3f48d9192d4",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "OPNsense Installer",
+    "text": "Note: To invoke the installer, log in with user installer and password opnsense\nAfter successfully booting up with the OPNsense Full Image (DVD, VGA, Serial), the firewall will be at the Live Environment’s login: prompt. To start the installation process, login with the user installer and password opnsense. If Importer was used to import an existing configuration, the installer and root user password will be the root password from the imported configuration.\nIf the installer user does not work, log in as user root and select: 8) Shell from the menu and type opnsense-installer. The opnsense-importer can also be run this way should you need to rerun the import.\nThe installer can always be run to clone an existing system, even for Nano images. This can be useful for creating live backups for later recovery.\nTip: The installer can also be started from an internal host using SSH. The default IP address is 192.168.1.1",
+    "source_url": "https://docs.opnsense.org/manual/install.html#opnsense-installer"
+  },
+  {
+    "chunk_id": "e0df20c9084e9c11",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "OPNsense Installer",
+    "text": "Attention: When installing an appliance with SD or MMC flash card storage, ensure you select the UFS filesystem and choose mmcsd0 in the Disk Selection. Do not choose da0 as that is the USB drive. As an example, this is applicable to the DEC677 Desktop Security Appliance.\nThe installation process involves the following steps:\n1. Keymap selection - The default configuration should be fine for most occasions.\n2. Install (UFS|ZFS) - Choose UFS or ZFS filesystem. ZFS is in most cases the best option as it is the most reliable option, but it does require enough capacity (a couple of gigabytes at least).\n3. Partitioning (ZFS) - Choose a device type. The default option (stripe) is usually acceptable when using a single disk.\n4. Disk Selection (ZFS) - Select the Storage device e.g. da0 or nvd0\n5. Last Chance! - Select Yes to continue with partitioning and to format the disk. However, doing so will destroy the contents of the disk.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#opnsense-installer"
+  },
+  {
+    "chunk_id": "3b34048e4296dd9b",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "OPNsense Installer",
+    "text": "6. Continue with recommended swap (UFS) - Yes is usually fine here unless the install target is very small (< 16GB)\n7. Select Root Password - Change and confirm the new root password\n8. Select Complete Install - Exits the installer and reboots the machine. The system is now installed and ready for initial configuration.\nWarning: You will lose all files on the installation disk. If another disk is to be used then choose a Custom installation instead of the Quick/Easy Install.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#opnsense-installer"
+  },
+  {
+    "chunk_id": "2c4a8fd9197a7665",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Nano Image",
+    "text": "To use the nano image follow this process:\n1. Create the system disk by using the Nano image. See Installation Media how to write the nano image to disk.\n2. Install the system disk drive into the system.\n3. Configure the system (BIOS) to boot from this disk.\n4. After the system boots, the firewall is ready to be configured.\nUsing the nano image for embedded systems, your firewall is already up and running. The configuration settings to enable Memory Disks (RAM disks) that minimize write cycles to relevant partitions by mounting these partitions in system memory and reporting features are disabled by default.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#nano-image"
+  },
+  {
+    "chunk_id": "af9dd8d6d729d46f",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Initial Configuration",
+    "text": "After installation, the system will prompt you for the interface assignment. If you ignore this, then the default settings will be applied. Installation ends with the login prompt.\nOnce interfaces are assigned, use the System Wizard to configure the firewall through the web interface.\nBy default you have to log in to enter the console.\nWelcome message\n* * * Welcome to OPNsense [OPNsense 15.7.25 (amd64/OpenSSL) on OPNsense * * *\n\nWAN (em1)     -> v4/DHCP4: 192.168.2.100/24\nLAN (em0)     -> v4: 192.168.1.1/24\n\nFreeBSD/10.1 (OPNsense.localdomain) (ttyv0)\n\nlogin:\nTip: A user can login to the console menu with his credentials. The default credentials after a fresh install are username “root” and password “opnsense”.\nVLANs and assigning interfaces",
+    "source_url": "https://docs.opnsense.org/manual/install.html#initial-configuration"
+  },
+  {
+    "chunk_id": "e3c1fa4c4d15e4ae",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Initial Configuration",
+    "text": "VLANs and assigning interfaces\nIf you choose to do manual interface assignment or when no config file can be found then you are asked to assign Interfaces and VLANs. VLANs are optional. If you do not need VLANs then choose no. You can always configure VLANs at a later time.\nLAN, WAN and optional interfaces\nThe first interface is the LAN interface. Type the appropriate interface name, for example “em0”. The second interface is the WAN interface. Type the appropriate interface name, e.g. “em1” . Possible additional interfaces can be assigned as OPT interfaces. If you assigned all your interfaces you can press [ENTER] and confirm the settings. OPNsense will configure your system and present the login prompt when finished.\nMinimum installation actions",
+    "source_url": "https://docs.opnsense.org/manual/install.html#initial-configuration"
+  },
+  {
+    "chunk_id": "c950b00a3a78197b",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Initial Configuration",
+    "text": "Minimum installation actions\nIn case of a minimum install setup (i.e. on CF cards), OPNsense can be run with all standard features, except for the ones that require disk writes, e.g. a caching proxy like Squid. Do not create a swap slice, but a RAM Disk instead. In the GUI enable System ‣ Settings ‣ Miscellaneous ‣ RAM Disk Settings and set the size to 100-128 MB or more, depending on your available RAM. Afterwards reboot.\nEnable RAM disk manually\nThen via console, check your /etc/fstab and make sure your primary partition has rw,noatime instead of just rw.\nConsole\nThe console menu shows 13 options.\n0)     Logout                              7)      Ping host\n1)     Assign interfaces                   8)      Shell\n2)     Set interface(s) IP address         9)      pfTop\n3)     Reset the root password             10)     Filter logs\n4)     Reset to factory defaults           11)     Restart web interface\n5)     Reboot system                       12)     Upgrade from console\n6)     Halt system                         13)     Restore a configuration\nTable: The console menu\nopnsense-update",
+    "source_url": "https://docs.opnsense.org/manual/install.html#initial-configuration"
+  },
+  {
+    "chunk_id": "5eec9c3f793cf83c",
+    "document_title": "Initial Installation & Configuration",
+    "section_heading": "Initial Configuration",
+    "text": "opnsense-update\nOPNsense features a command line interface (CLI) tool “opnsense-update”. Via menu option 8) Shell, the user can get to the shell and use opnsense-update.\nFor help, type man opnsense-update and press [Enter].\nUpgrade from console\nThe other method to upgrade the system is via console option 12) Upgrade from console\nGUI\nAn update can be done through the GUI via System ‣ Firmware ‣ Updates.",
+    "source_url": "https://docs.opnsense.org/manual/install.html#initial-configuration"
+  },
+  {
+    "chunk_id": "749d14ea2f9ee467",
+    "document_title": "Serial Console connectivity",
+    "section_heading": "Serial Console connectivity",
+    "text": "The following device families offer a mini-usb connection which can be used for serial communication:\nSeries | Formfactor | Range\nDEC6XX | Desktop | Entry level\nDEC7XX | Desktop | Midrange\nDEC8XX | Desktop | Enterprise\nDEC26XX | Rack | Entry level\nDEC27XX | Rack | Midrange\nDEC38XX | Rack | Enterprise\nDEC40XX | Rack | Enterprise / Datacenter\nSupplied with the firewall is a mini-usb to usb cable, use this to connect the to your PC (Windows, Linux, Mac) next start your terminal program (Putty, screen, etc).\nThe baudrate should be set to 115200,8N1, more information about how to use the serial console is available in our serial access guide\nNote: The default configured settings in OPNsense for proper serial connectivity in System->Settings->Administration are as followed:\nsetting | value\nPrimary Console | Serial Console\nSecondary Console | None\nSerial Speed | 115200\nUSB-based serial | (unchecked)\nConsole menu | (checked)",
+    "source_url": "https://docs.opnsense.org/hardware/serial_connectivity.html#serial-console-connectivity"
+  },
+  {
+    "chunk_id": "4c202e2c9c7dca0c",
+    "document_title": "Serial Console connectivity",
+    "section_heading": "Serial Console connectivity",
+    "text": "Console menu | (checked)\nWindows Tip: On windows a COM port would be assigned after connecting the unit to usb, to find which one (COM1, COM2, .,) to use, keep the windows key pressed and hit R (Windows+R) and execute the following command devmgmt.msc to open the device manager.\nWindows Tip: In the device manager all available ports are visible under the “Ports (COM & LPT)” section.",
+    "source_url": "https://docs.opnsense.org/hardware/serial_connectivity.html#serial-console-connectivity"
+  },
+  {
+    "chunk_id": "e137838447b3d8de",
+    "document_title": "Serial Console connectivity",
+    "section_heading": "Legacy UART vs. UEFI serial",
+    "text": "Starting from OPNsense 22.1 (22.4 for the business edition) and the change to FreeBSD 13-STABLE, support for EFI serial has changed, which requires EFI based systems to disable legacy support to prevent confusing the operating system. Should you connect your Deciso appliance with a serial line and get limited output / no output from the point of handover to the OS, it is important your BIOS settings are updated to disable legacy UART.\nWhile in the BIOS, go to Setup Utility –> AMD CBS –> FCH Common Options –> UART Configuration Options –> UART 0 Legacy Options. and make sure this setting is set to Disabled.",
+    "source_url": "https://docs.opnsense.org/hardware/serial_connectivity.html#legacy-uart-vs-uefi-serial"
+  },
+  {
+    "chunk_id": "f2d0f8dcc43c2236",
+    "document_title": "Gateways",
+    "section_heading": "Gateways",
+    "text": "Gateways define the possible routes that can be used to access other networks, such as the internet. All different paths that are available to your firewall can be managed from this page, which can be found at System->Gateways->Configuration.\nYou can either define these gateways yourself, or they can be provided automatically from dynamical configured interfaces (e.g. dhcp), in which case they won’t have a predefined address.\nWhen a gateway is generated automatically, you still have the ability to change its settings. Automatically generated gateways usually have names like WAN_DHCP.\nIn cases where you need to forward specific networks to a specific target, you can use static routes, which can be configured in System->Routes->Configuration and depend on the entries shown in the gateway page.\nA specific kind of route is the default route, this is where all traffic is being send when no other static route is configured. There can only be one default at a time per ip protocol (ipv4, ipv6) in the system routing table.",
+    "source_url": "https://docs.opnsense.org/manual/gateways.html#gateways"
+  },
+  {
+    "chunk_id": "c907b39701c1c505",
+    "document_title": "Gateways",
+    "section_heading": "Default gateways",
+    "text": "Since there can only be one active default gateway, we need a method to figure out which one to use. For both ip protocols (ipv4, ipv6), this is determined equally.\nGateways have priorities, ranging from 1 [very important] to 255 [least important], automatically generated gateways will receive a low priority by default (which you can change manually).\nNext there is a setting called upstream, which marks the gateway as favourable for default gateway selection, there can be more than one upstream configured at the same time.\nWhen choosing a default, the algorithm will always sort upstream gateways higher (more attractive) and will use the priority next. If none of the gateways is explicitly chosen as upstream, the first non upstream is chosen.\nIn cases where gateway monitoring is configured, choosing a gateway also involves testing its current status and act accordingly when the monitored address is not reachable.",
+    "source_url": "https://docs.opnsense.org/manual/gateways.html#default-gateways"
+  },
+  {
+    "chunk_id": "5e924a4cb5eb5fa1",
+    "document_title": "Gateways",
+    "section_heading": "Default gateways",
+    "text": "By default the system only chooses a (new) default gateway on startup or when an interface is connected or disconnected. In many cases you might want the default gateway also changed when the current gateway is not reachable anymore (via configured monitoring), in which case you can enable “Gateway switching” in System->Settings->General\nTip: In case you have multiple (dynamic) gateways, which should fall over in a specific order on failure, just set a priority and upstream flag. (e.g. favour fiber optics above 4g) Your choices should be reflected accordingly in the gateway grid (most important first).",
+    "source_url": "https://docs.opnsense.org/manual/gateways.html#default-gateways"
+  },
+  {
+    "chunk_id": "ca21b3763f77c7ca",
+    "document_title": "Gateways",
+    "section_heading": "Overview page",
+    "text": "The overview page (System->Gateways->Configuration) shows all currently known gateways and their statuses in order of importance (most important on top). When a gateway is considered “default” it will show (active) behind the name.\nNote: The (active) status shown in the list reflects the current calculated default, which might differ from the machine routing if gateway switching is not enabled. You can always check the current active default in System->Routes->Status\nTip: When debugging dynamic gateway issues, always check if your expected gateway is actually in the list. The system will only consider items shown here.",
+    "source_url": "https://docs.opnsense.org/manual/gateways.html#overview-page"
+  },
+  {
+    "chunk_id": "87e5901f02672d44",
+    "document_title": "Gateways",
+    "section_heading": "Settings",
+    "text": "Below you will find the most important settings that are available for a gateway item.\nDisabled | (temporary) disable this item\nName | Unique name for this gateway\nDescription | Optional description for this item\nInterface | The interface this gateway is connected to\nAddress Family | IP family (v4 or v6)\nIP address | Address of our gateway, empty/dynamic when dynamically generated.\nUpstream Gateway | Upstream gateway, consider this gateway as default gateway candidate\nFar Gateway | Checkbox to allow the gateway to exist outside of the interface subnet.\nDisable Gateway Monitoring | Disable monitoring (consider online)\nDisable Host Route | Do not create a dedicated host route for this monitor.\nFailover States | If this gateway goes down, force clients to reconnect over a different online gateway by killing states associated with this gateway. This option requires “default gateway switching” to be enabled, or this gateway assigned as part of a gateway group to trigger.",
+    "source_url": "https://docs.opnsense.org/manual/gateways.html#settings"
+  },
+  {
+    "chunk_id": "f4c16c0a28ddeead",
+    "document_title": "Gateways",
+    "section_heading": "Settings",
+    "text": "Failback States | If another gateway comes up with a higher priority than this gateway, force clients to reconnect by killing states associated with this gateway. This option requires “default gateway switching” to be enabled, or this gateway assigned as part of a gateway group to trigger. The common use case for this option are metered connections over LTE that should only be used when no other gateway is online.\nMonitor IP | Alternative address to monitor, always make sure the address is actually reachable and using this interface (via a static gateway)\nMark Gateway as Down | Consider this gateway as down, so it can’t be considered as default gateway\nPriority | Prioritizes this gateway, a lower value means more important.",
+    "source_url": "https://docs.opnsense.org/manual/gateways.html#settings"
+  },
+  {
+    "chunk_id": "149cde79af51c5be",
+    "document_title": "Gateways",
+    "section_heading": "Missing dynamic gateway",
+    "text": "Most dynamic interface types write their current gateway into a file named /tmp/[interface]_router or /tmp/[interface]_routerv6. When the expected gateway is not listed in the page, there might be an issue with the interface type (for example the remote server isn’t providing one at the moment).\nNote: Some VPN types support sending traffic to the interface without knowing an intermediate gateway, to enable this check “Dynamic gateway policy” in the interface settings.",
+    "source_url": "https://docs.opnsense.org/manual/gateways.html#missing-dynamic-gateway"
+  },
+  {
+    "chunk_id": "bf9c02e57197a553",
+    "document_title": "Gateways",
+    "section_heading": "Gateway marked offline",
+    "text": "When a gateway is marked offline, always check if the monitor address is reachable via the correct interface first. You can use Interfaces->Diagnostics->Ping to test connectivity. In case the monitor address is not in the same subnet as the interface, also check if there’s a static route (System->Routes->Status) available which sends the requested traffic to the correct upstream gateway.\nThere should always be a dpinger process active, which you can check on the services page (System->Diagnostics->Services), finally if all seems to be running you can deep dive into the packets leaving the interface, if dpinger is active, there should be ICMP packets heading to your monitor address, which you can inspect using Interfaces->Diagnostics->Packet Capture.",
+    "source_url": "https://docs.opnsense.org/manual/gateways.html#gateway-marked-offline"
+  },
+  {
+    "chunk_id": "b10534fc3f3327ed",
+    "document_title": "Support",
+    "section_heading": "Support",
+    "text": "Firewalls can be complex devices, in which case it helps to have some pointers when running into issues. When official hardware is used, a free year of OPNsense Business Edition is offered with the product.\nIn case a problem emerges, we need to establish if this is related to either hardware or software. Over the years we have seen quite some different challenges people run into, which we would like to highlight in this chapter, including feedback our engineers need to assess if an issue is hardware related. To assist with installation and/or configuration challenges, we can always offer support when subscribed to our business support service.\nTip: Always make sure to backup your configuration before doing any debugging.\nNote: To start an RMA procedure, always contact our sales team (sales at opnsense dot com) first, make sure to let us know which device serial number it relates to.",
+    "source_url": "https://docs.opnsense.org/hardware/support.html#support"
+  },
+  {
+    "chunk_id": "8e63d9574f55d2fc",
+    "document_title": "Support",
+    "section_heading": "Support",
+    "text": "Note: When redacting output for security reasons, always make sure networks are replaced with similar numbers (specifically using the same subnets), for example when using 192.168.1.1/24 on the firewall and not wanting to share that information, just replace it with something like x1.x1.x1.1/24 so we know there is a /24 network for which we use the .1 address.\nWhen sharing information with our team, you often need to collect some data from the machine, you can either arrange that via serial connectivity or a secure shell.",
+    "source_url": "https://docs.opnsense.org/hardware/support.html#support"
+  },
+  {
+    "chunk_id": "12f10ec5866e2803",
+    "document_title": "Support",
+    "section_heading": "Network connectivity issues",
+    "text": "When there’s no or limited network connectivity, we need to establish if there is a physical connectivity issue first. Always make sure to use well shielded network cables and check connectivity on the same switch port using a laptop or other device to rule out issues with the other end of the connection.\nKnowing both cable and switch (or modem) connectivity is fine, we can start investigating if the issue is caused by a specific port or if its a more generic issue. We can use Interfaces ‣ Assignments to switch ports around, so for example if igc0 is having issues, try to move the function to another port and see if the issue persists after a clean reboot.\nIf the issue seems to be isolated to a single (specific) port, when contacting our office, please share the status of the lights for both working and non working ports and via a console collect the output of the following commands after a clean reboot:\ndmesg\nifconfig -m -v\nifinfo\nIn cases where the issue seems to persist when choosing another port, the easiest option to rule out hardware issues is to reinstall the device and retest with our default settings.",
+    "source_url": "https://docs.opnsense.org/hardware/support.html#network-connectivity-issues"
+  },
+  {
+    "chunk_id": "31080300e5b53a0b",
+    "document_title": "Support",
+    "section_heading": "Boot issues / drive issues",
+    "text": "In order to debug, we need to establish console connectivity first using the (serial) console port. When powering up the machine, after a while, there’s usually some output from the bios of the machine.\nYou can use the <ESC> key to select a boot device, with this you can boot from a usb stick to reinstall if you’re not able to boot into OPNsense at all.\nIn some cases, even with a zfs filesystem, it happens that the filesystem gets corrupted, if that’s the case, it’s usually best to reinstall the device (see reinstalling).\nMost of our devices use NVME storage, if your device contains one and you wish to reinstall as clean as possible (which is advisable in some situations), boot into the installer, login using root with the password opnsense next choose 8 for console and execute the following command:\nnvmecontrol format nvme0\nThen exit to login prompt (type exit and select 0) And try re-installing (using installer with password opnsense).",
+    "source_url": "https://docs.opnsense.org/hardware/support.html#boot-issues-drive-issues"
+  },
+  {
+    "chunk_id": "9672da8153ba34cf",
+    "document_title": "Support",
+    "section_heading": "Random crashes or reboots",
+    "text": "When the machine crashes with a “kernel” crash, there’s often a crash report in System ‣ Firmware ‣ Reporter, you can upload that via the reporter to us adding your email address (to help us find it) or you can copy any relevant information that is reported there and send it to our team.\nIn most cases, to exclude hardware issues, it’s best to reinstall the machine and test it without any additional plugins installed. If the machine remains unstable in that case, please share the crash reporter output and the output of the following commands so we can assess next steps on our end:\ndmesg\ncat /var/log/system/latest.log",
+    "source_url": "https://docs.opnsense.org/hardware/support.html#random-crashes-or-reboots"
+  },
+  {
+    "chunk_id": "83936a4cb88f4fa0",
+    "document_title": "Support",
+    "section_heading": "Reinstalling the Business Edition",
+    "text": "Using your license number, you can always download the latest software installers from our servers, these are located at https://opnsense-update.deciso.com/[license_number]/Installers.\nThe filenames are similar to the ones used for the community edition, these are explained here, just continue reading in that section of the manual to learn how to verify the files, create a bootable usb stick and run the installer. Both versions are similar when it comes to installation.\nNote: For installs on our hardware, you will need the serial type.",
+    "source_url": "https://docs.opnsense.org/hardware/support.html#reinstalling-the-business-edition"
+  }
+]

@@ -1,0 +1,19 @@
+# Official HTML documentation
+beautifulsoup4==4.15.0
+requests==2.34.2
+
+# CPU embeddings and vector search
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+sentence-transformers==5.7.0
+tokenizers==0.23.3
+faiss-cpu==1.16.1
+numpy==2.5.5
+
+# Generation, configuration and UI
+groq==1.7.0
+python-dotenv==1.2.4
+streamlit==1.68.0
+
+# Tests
+pytest==9.2.0

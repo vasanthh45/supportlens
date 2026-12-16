@@ -1,0 +1,124 @@
+[
+  {
+    "id": "V01",
+    "question": "Where do embedded and full images keep logs and cache data by default?",
+    "category": "factual",
+    "expected_status": "answered",
+    "expected": "Embedded in memory, full on local drive.",
+    "ground_truth": [
+      "21871bb5a58b5b36"
+    ],
+    "references": [
+      "https://docs.opnsense.org/manual/install.html#embedded-vs-full"
+    ]
+  },
+  {
+    "id": "V02",
+    "question": "What filesystem formats can the second USB drive use for a new OPNsense Importer migration?",
+    "category": "factual",
+    "expected_status": "answered",
+    "expected": "FAT or FAT32.",
+    "ground_truth": [
+      "f8fdf475f97e068a"
+    ],
+    "references": [
+      "https://docs.opnsense.org/manual/install.html#opnsense-importer"
+    ]
+  },
+  {
+    "id": "V03",
+    "question": "How much free Business Edition time comes with official hardware?",
+    "category": "factual",
+    "expected_status": "answered",
+    "expected": "One year.",
+    "ground_truth": [
+      "b10534fc3f3327ed"
+    ],
+    "references": [
+      "https://docs.opnsense.org/hardware/support.html#support"
+    ]
+  },
+  {
+    "id": "V04",
+    "question": "My monitored gateway becomes unreachable but the default doesn't change. Which setting should I enable and where?",
+    "category": "troubleshooting",
+    "expected_status": "answered",
+    "expected": "Gateway switching in System > Settings > General.",
+    "ground_truth": [
+      "5e924a4cb5eb5fa1"
+    ],
+    "references": [
+      "https://docs.opnsense.org/manual/gateways.html#default-gateways"
+    ]
+  },
+  {
+    "id": "V05",
+    "question": "My next hop is outside the interface subnet. Which gateway checkbox permits this?",
+    "category": "troubleshooting",
+    "expected_status": "answered",
+    "expected": "Far Gateway.",
+    "ground_truth": [
+      "87e5901f02672d44"
+    ],
+    "references": [
+      "https://docs.opnsense.org/manual/gateways.html#settings"
+    ]
+  },
+  {
+    "id": "V06",
+    "question": "The installer shows da0 and mmcsd0 on my SD card appliance. How do I avoid installing on the USB drive?",
+    "category": "troubleshooting",
+    "expected_status": "answered",
+    "expected": "Use UFS with mmcsd0, avoid da0 (USB).",
+    "ground_truth": [
+      "e0df20c9084e9c11"
+    ],
+    "references": [
+      "https://docs.opnsense.org/manual/install.html#opnsense-installer"
+    ]
+  },
+  {
+    "id": "V07",
+    "question": "Which USB connector is used for DEC7XX serial communication, and what is the exact cable part number?",
+    "category": "partial",
+    "expected_status": "partial",
+    "expected": "Mini-USB. Part number not documented.",
+    "ground_truth": [
+      "749d14ea2f9ee467"
+    ],
+    "references": [
+      "https://docs.opnsense.org/hardware/serial_connectivity.html#serial-console-connectivity"
+    ]
+  },
+  {
+    "id": "V08",
+    "question": "Where do I assign additional Ethernet ports, and what is the maximum number of VLANs per port?",
+    "category": "partial",
+    "expected_status": "partial",
+    "expected": "Interfaces > Assignments. VLAN limit not provided.",
+    "ground_truth": [
+      "c95de6356bdcb37f"
+    ],
+    "references": [
+      "https://docs.opnsense.org/hardware/quickstart.html#port-assignments"
+    ]
+  },
+  {
+    "id": "V09",
+    "question": "How do I configure OPNsense to export NetFlow to a remote collector?",
+    "category": "unsupported",
+    "expected_status": "unsupported",
+    "expected": "Decline without claims or citations.",
+    "ground_truth": [],
+    "references": []
+  },
+  {
+    "id": "V10",
+    "question": "What is the boiling point of ethanol?",
+    "category": "unsupported",
+    "expected_status": "unsupported",
+    "expected": "Decline without claims or citations.",
+    "ground_truth": [],
+    "references": []
+  }
+]

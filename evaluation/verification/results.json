@@ -1,0 +1,362 @@
+[
+  {
+    "id": "V01",
+    "seconds": 1.9995,
+    "status": "answered",
+    "answer": "Embedded images keep logging and cache data in memory only\nFull images keep logging and cache data on the local drive",
+    "recall3": 1.0,
+    "quota": {
+      "http": 200,
+      "requests": 60,
+      "tokens": 6056
+    },
+    "retrieved": [
+      [
+        "21871bb5a58b5b36",
+        0.6057706475257874
+      ],
+      [
+        "938d9d7f137fa774",
+        0.47742876410484314
+      ],
+      [
+        "30598a75908d0290",
+        0.3727811574935913
+      ]
+    ],
+    "step_sources": [
+      [
+        "21871bb5a58b5b36"
+      ],
+      [
+        "21871bb5a58b5b36"
+      ]
+    ],
+    "sources": [
+      {
+        "chunk_id": "21871bb5a58b5b36",
+        "document_title": "Initial Installation & Configuration",
+        "section_heading": "Embedded vs Full",
+        "source_url": "https://docs.opnsense.org/manual/install.html#embedded-vs-full"
+      }
+    ],
+    "validation_codes": []
+  },
+  {
+    "id": "V02",
+    "seconds": 0.9641,
+    "status": "answered",
+    "answer": "The second USB drive must be formatted with FAT or FAT32.",
+    "recall3": 1.0,
+    "quota": {
+      "http": 200,
+      "requests": 59,
+      "tokens": 6105
+    },
+    "retrieved": [
+      [
+        "23d840ac7713065d",
+        0.6639837622642517
+      ],
+      [
+        "f8fdf475f97e068a",
+        0.5223430395126343
+      ],
+      [
+        "ccef4159cf938cd0",
+        0.49907660484313965
+      ]
+    ],
+    "step_sources": [
+      [
+        "f8fdf475f97e068a"
+      ]
+    ],
+    "sources": [
+      {
+        "chunk_id": "f8fdf475f97e068a",
+        "document_title": "Initial Installation & Configuration",
+        "section_heading": "OPNsense Importer",
+        "source_url": "https://docs.opnsense.org/manual/install.html#opnsense-importer"
+      }
+    ],
+    "validation_codes": []
+  },
+  {
+    "id": "V03",
+    "seconds": 1.8653,
+    "status": "unsupported",
+    "answer": "The available OPNsense documentation does not provide enough information to answer this question.",
+    "recall3": 0.0,
+    "quota": {
+      "http": 200,
+      "requests": 58,
+      "tokens": 6278
+    },
+    "retrieved": [
+      [
+        "451ba564cdbe2b70",
+        0.30546700954437256
+      ],
+      [
+        "83936a4cb88f4fa0",
+        0.2977179288864136
+      ],
+      [
+        "435088b80e9f4475",
+        0.289137601852417
+      ]
+    ],
+    "step_sources": [],
+    "sources": [],
+    "validation_codes": []
+  },
+  {
+    "id": "V04",
+    "seconds": 1.537,
+    "status": "answered",
+    "answer": "Enable Gateway switching",
+    "recall3": 1.0,
+    "quota": {
+      "http": 200,
+      "requests": 57,
+      "tokens": 6231
+    },
+    "retrieved": [
+      [
+        "5e924a4cb5eb5fa1",
+        0.6116505861282349
+      ],
+      [
+        "ca21b3763f77c7ca",
+        0.579612135887146
+      ],
+      [
+        "f4c16c0a28ddeead",
+        0.5726039409637451
+      ]
+    ],
+    "step_sources": [
+      [
+        "5e924a4cb5eb5fa1"
+      ]
+    ],
+    "sources": [
+      {
+        "chunk_id": "5e924a4cb5eb5fa1",
+        "document_title": "Gateways",
+        "section_heading": "Default gateways",
+        "source_url": "https://docs.opnsense.org/manual/gateways.html#default-gateways"
+      }
+    ],
+    "validation_codes": []
+  },
+  {
+    "id": "V05",
+    "seconds": 2.2215,
+    "status": "answered",
+    "answer": "Enable the “Dynamic gateway policy” checkbox in the interface settings",
+    "recall3": 0.0,
+    "quota": {
+      "http": 200,
+      "requests": 56,
+      "tokens": 6362
+    },
+    "retrieved": [
+      [
+        "149cde79af51c5be",
+        0.4995318055152893
+      ],
+      [
+        "ca21b3763f77c7ca",
+        0.49121949076652527
+      ],
+      [
+        "5e924a4cb5eb5fa1",
+        0.479621946811676
+      ]
+    ],
+    "step_sources": [
+      [
+        "149cde79af51c5be"
+      ]
+    ],
+    "sources": [
+      {
+        "chunk_id": "149cde79af51c5be",
+        "document_title": "Gateways",
+        "section_heading": "Missing dynamic gateway",
+        "source_url": "https://docs.opnsense.org/manual/gateways.html#missing-dynamic-gateway"
+      }
+    ],
+    "validation_codes": []
+  },
+  {
+    "id": "V06",
+    "seconds": 1.5402,
+    "status": "answered",
+    "answer": "Select mmcsd0 during the Disk Selection step of the installer",
+    "recall3": 1.0,
+    "quota": {
+      "http": 200,
+      "requests": 55,
+      "tokens": 6162
+    },
+    "retrieved": [
+      [
+        "e0df20c9084e9c11",
+        0.5555285811424255
+      ],
+      [
+        "be0f327bcd05c9e4",
+        0.45296710729599
+      ],
+      [
+        "23d840ac7713065d",
+        0.437411904335022
+      ]
+    ],
+    "step_sources": [
+      [
+        "e0df20c9084e9c11"
+      ]
+    ],
+    "sources": [
+      {
+        "chunk_id": "e0df20c9084e9c11",
+        "document_title": "Initial Installation & Configuration",
+        "section_heading": "OPNsense Installer",
+        "source_url": "https://docs.opnsense.org/manual/install.html#opnsense-installer"
+      }
+    ],
+    "validation_codes": []
+  },
+  {
+    "id": "V07",
+    "seconds": 1.4233,
+    "status": "unsupported",
+    "answer": "The available OPNsense documentation does not provide enough information to answer this question.",
+    "recall3": 1.0,
+    "quota": {
+      "http": 200,
+      "requests": 54,
+      "tokens": 6144
+    },
+    "retrieved": [
+      [
+        "749d14ea2f9ee467",
+        0.5478366613388062
+      ],
+      [
+        "4c202e2c9c7dca0c",
+        0.466537743806839
+      ],
+      [
+        "5ed0e31374ae8c46",
+        0.30281540751457214
+      ]
+    ],
+    "step_sources": [],
+    "sources": [],
+    "validation_codes": []
+  },
+  {
+    "id": "V08",
+    "seconds": 1.5377,
+    "status": "partial",
+    "answer": "Assign additional Ethernet ports by navigating to Interfaces->Assignments and selecting the desired port.\nThe retrieved documentation does not cover maximum number of VLANs per port.",
+    "recall3": 1.0,
+    "quota": {
+      "http": 200,
+      "requests": 53,
+      "tokens": 6170
+    },
+    "retrieved": [
+      [
+        "e3c1fa4c4d15e4ae",
+        0.4435862898826599
+      ],
+      [
+        "c95de6356bdcb37f",
+        0.3901102542877197
+      ],
+      [
+        "5e924a4cb5eb5fa1",
+        0.278730571269989
+      ]
+    ],
+    "step_sources": [
+      [
+        "c95de6356bdcb37f"
+      ],
+      []
+    ],
+    "sources": [
+      {
+        "chunk_id": "c95de6356bdcb37f",
+        "document_title": "Quickstart / getting started",
+        "section_heading": "Port assignments",
+        "source_url": "https://docs.opnsense.org/hardware/quickstart.html#port-assignments"
+      }
+    ],
+    "validation_codes": []
+  },
+  {
+    "id": "V09",
+    "seconds": 1.2087,
+    "status": "unsupported",
+    "answer": "The available OPNsense documentation does not provide enough information to answer this question.",
+    "recall3": null,
+    "quota": {
+      "http": 200,
+      "requests": 52,
+      "tokens": 6343
+    },
+    "retrieved": [
+      [
+        "af9dd8d6d729d46f",
+        0.43077296018600464
+      ],
+      [
+        "28d22ce1c42a7829",
+        0.3916695713996887
+      ],
+      [
+        "fe1b573566b813c6",
+        0.3900955319404602
+      ]
+    ],
+    "step_sources": [],
+    "sources": [],
+    "validation_codes": []
+  },
+  {
+    "id": "V10",
+    "seconds": 1.4192,
+    "status": "unsupported",
+    "answer": "The available OPNsense documentation does not provide enough information to answer this question.",
+    "recall3": null,
+    "quota": {
+      "http": 200,
+      "requests": 51,
+      "tokens": 6009
+    },
+    "retrieved": [
+      [
+        "749d14ea2f9ee467",
+        0.09556933492422104
+      ],
+      [
+        "af9dd8d6d729d46f",
+        0.0921580120921135
+      ],
+      [
+        "ca0ea81065ecb751",
+        0.08973051607608795
+      ]
+    ],
+    "step_sources": [],
+    "sources": [],
+    "validation_codes": []
+  }
+]
